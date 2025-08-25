@@ -1,0 +1,280 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #282a36;
+    color: #e0e0e0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #1e1e2e;
+    color: #fff;
+    padding: 1rem 0;
+    border-bottom: 3px solid #ffc107;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+header .logo img {
+    height: 50px;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+}
+
+header ul li {
+    margin-left: 20px;
+}
+
+header ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header .get-started {
+    background: #ffc107;
+    color: #1a1a2e;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    text-align: center;
+    background: #1a1a2e;
+}
+
+.hero-content {
+    width: 50%;
+    padding-right: 20px;
+    text-align: left;
+}
+
+.hero-content .premium-service {
+    background: #ffc107;
+    color: #1a1a2e;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin: 20px 0;
+    color: #fff;
+}
+
+.hero-content h1 span {
+    color: #ffc107;
+}
+
+.hero-content p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.hero-buttons button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.hero-buttons .start-dispatching {
+    background: #ffc107;
+    color: #1a1a2e;
+}
+
+.hero-buttons .call-now {
+    background: #333;
+    color: #fff;
+}
+
+.hero-image {
+    width: 50%;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.services, .plans, .about, .contact {
+    padding: 50px 0;
+    text-align: center;
+    background: #1e1e2e;
+    margin-top: 20px;
+}
+
+.services h2, .plans h2, .about h2, .contact h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.services p, .plans p, .about p, .contact p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.service-cards, .plan-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-cards .card, .plan-cards .card {
+    background: #282a36;
+    padding: 30px;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: left;
+}
+
+.service-cards .card h3, .plan-cards .card h3 {
+    color: #ffc107;
+    margin-bottom: 15px;
+}
+
+.service-cards .card ul, .plan-cards .card ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.service-cards .card ul li, .plan-cards .card ul li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.service-cards .card ul li::before, .plan-cards .card ul li::before {
+    content: '\2713'; /* Checkmark */
+    color: #ffc107;
+    position: absolute;
+    left: 0;
+}
+
+.service-cards .card button, .plan-cards .card button {
+    background: #ffc107;
+    color: #1a1a2e;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.about-features {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.about-features div h4 {
+    color: #ffc107;
+    font-size: 1.5em;
+}
+
+.about ul {
+    list-style: none;
+    width: 60%;
+    margin: auto;
+    text-align: left;
+}
+
+.about ul li {
+    background: #282a36;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.about ul li h4 {
+    color: #ffc107;
+    margin-bottom: 5px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact-info .card {
+    background: #282a36;
+    padding: 30px;
+    border-radius: 10px;
+    width: 45%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.contact-info .card h3 {
+    color: #ffc107;
+    margin-bottom: 15px;
+}
+
+.contact-info .card button {
+    background: #ffc107;
+    color: #1a1a2e;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    background: #1e1e2e;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+
+
+.about-features div i {
+    font-size: 2em;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+
